@@ -1,11 +1,12 @@
+import Link from 'next/link';
 import { profile } from './content';
 export default function NotFound() {
   return (
     <main>
       <header className="header">
-        <a className="wordmark" href="/" aria-label="Portfolio home">
+        <Link className="wordmark" href="/" aria-label="Portfolio home">
           p<span>・</span>
-        </a>
+        </Link>
         <span className="header-note">PERSONAL PORTFOLIO</span>
       </header>
       <section className="section lost">
@@ -24,9 +25,9 @@ export default function NotFound() {
           Plenty of this portfolio is still unwritten, but not this address. The
           work that does exist lives on the home page.
         </p>
-        <a className="glass hero-button" href="/">
+        <Link className="glass hero-button" href="/">
           Back to the portfolio <span>↘</span>
-        </a>
+        </Link>
       </section>
       <footer className="lost-footer">
         <span className="micro">{profile.name.toUpperCase()}</span>

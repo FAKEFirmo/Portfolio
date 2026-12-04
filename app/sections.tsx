@@ -1,4 +1,4 @@
-import { profile, capabilities } from './content';
+import { profile } from './content';
 export function SectionLabel({
   number,
   children,
@@ -10,68 +10,6 @@ export function SectionLabel({
     <p className="eyebrow" data-reveal>
       {number} / {children}
     </p>
-  );
-}
-export function Work() {
-  return (
-    <section className="section work student-work" id="work" data-rule>
-      <SectionLabel number="02">LEARNING / EXPLORATION</SectionLabel>
-      <div className="work-heading">
-        <h2 data-reveal="lines">
-          <span className="line">
-            <span>At the beginning.</span>
-          </span>
-          <span className="line muted">
-            <span>Room to grow.</span>
-          </span>
-        </h2>
-        <p className="section-description" data-reveal>
-          My portfolio is taking shape alongside my studies. Coursework and
-          personal explorations will find their place here as they develop.
-        </p>
-      </div>
-    </section>
-  );
-}
-export function Capabilities() {
-  return (
-    <section className="section capabilities" id="capabilities">
-      <SectionLabel number="02">CAPABILITIES</SectionLabel>
-      <div className="cap-layout">
-        <div>
-          <h2>
-            From the first
-            <br />
-            <span className="muted">what if.</span>
-            <br />
-            To the final detail.
-          </h2>
-          <p className="section-description">
-            Capability areas below are placeholders.
-            <br />
-            Your practice will give them substance.
-          </p>
-        </div>
-        <div>
-          {capabilities.map((c) => (
-            <div className="cap-row" key={c.number}>
-              <span className="micro">{c.number}</span>
-              <div>
-                <h3>{c.title}</h3>
-                <p>{c.description}</p>
-                <span className="cap-tags">{c.tags}</span>
-                <a
-                  href={`#project-${c.project}`}
-                  className="project-connection"
-                >
-                  Related work / {c.project} <span>↗</span>
-                </a>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
   );
 }
 export function Credentials() {
@@ -170,39 +108,10 @@ function ArmBlueprint() {
     </figure>
   );
 }
-export function Trajectory() {
-  return (
-    <section className="section trajectory" id="background">
-      <SectionLabel number="05">BACKGROUND / TRAJECTORY</SectionLabel>
-      <h2>
-        Every step.
-        <br />
-        <span className="muted">A new perspective.</span>
-      </h2>
-      <div className="timeline">
-        {[
-          { title: 'The starting point', text: 'Where your curiosity began.' },
-          {
-            title: 'Finding a direction',
-            text: 'The experiences that shaped your interests.',
-          },
-          { title: 'The next chapter', text: 'What you are exploring now.' },
-        ].map((x, i) => (
-          <div className="timeline-item" key={x.title}>
-            <span className="timeline-mark" />
-            <p className="micro">CHAPTER 0{i + 1} · TO BE ADDED</p>
-            <h3>{x.title}</h3>
-            <p>{x.text}</p>
-          </div>
-        ))}
-      </div>
-    </section>
-  );
-}
 export function About() {
   return (
     <section className="section about" id="about" data-rule>
-      <SectionLabel number="03">ABOUT</SectionLabel>
+      <SectionLabel number="02">ABOUT</SectionLabel>
       <div className="about-layout">
         <h2 data-reveal="lines">
           <span className="line">
@@ -219,7 +128,7 @@ export function About() {
             the degree.
           </p>
           <p className="section-description" data-reveal>
-            I'm someone who's always open to learn more, that is probably why I love
+            I&apos;m someone who&apos;s always open to learn more, that is probably why I love
             interacting with different people from all around the world. It teaches you
             how different cultures approach things uniquely.
             Navigating multiple viewpoints enhances my ability to analyze situations 
@@ -244,7 +153,7 @@ export function Contact() {
   ];
   return (
     <section className="section contact" id="contact" data-rule>
-      <SectionLabel number="04">CONTACT</SectionLabel>
+      <SectionLabel number="03">CONTACT</SectionLabel>
       <div className="contact-heading">
         <h2 data-reveal="lines">
           <span className="line">

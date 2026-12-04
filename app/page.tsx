@@ -1,10 +1,10 @@
 import { profile } from './content';
-import { Work, Credentials, About, Contact } from './sections';
+import { Credentials, About, Contact } from './sections';
 import Motion from './motion';
 export default function Home() {
   return (
     <main>
-      <a className="skip" href="#work">
+      <a className="skip" href="#education">
         Skip to studies
       </a>
       <header className="header">
@@ -38,27 +38,19 @@ export default function Home() {
           </h1>
           <p className="hero-role">{profile.role}</p>
           <p className="hero-intro">{profile.introduction}</p>
-          <a className="glass hero-button" href="#work">
+          <a className="glass hero-button" href="#education">
             Follow my journey <span>↘</span>
           </a>
         </div>
-        <div className="hero-note glass">
-          <span className="status-dot" />
-          PORTFOLIO IN PROGRESS
-          <span className="note-line">
-            Engineering student. At the beginning.
-          </span>
-        </div>
         <div className="hero-bottom">
           <span>IDEAS INTO SOMETHING REAL</span>
-          <a href="#work">
+          <a href="#education">
             SCROLL TO EXPLORE <span>↓</span>
           </a>
-          <span>01 — 05</span>
+          <span>01 — 03</span>
         </div>
       </section>
       <Credentials />
-      <Work />
       <About />
       <Contact />
       <Motion />
